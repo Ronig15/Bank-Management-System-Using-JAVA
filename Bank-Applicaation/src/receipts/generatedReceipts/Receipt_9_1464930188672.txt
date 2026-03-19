@@ -1,0 +1,8 @@
+================  GG BANK ================
+Transaction Type : Transfer
+Transaction ID   : 9
+Account Number   : 1464930188672
+Amount           : ₹ 500.0
+Date             : 2026-03-19T22:43:47.878406600
+Description      : Transfer from account 'acc1' to 'acc2' 
+==========================================

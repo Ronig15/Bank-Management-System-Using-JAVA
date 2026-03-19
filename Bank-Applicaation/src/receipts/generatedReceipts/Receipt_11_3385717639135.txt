@@ -1,0 +1,8 @@
+================  GG BANK ================
+Transaction Type : Transfer
+Transaction ID   : 11
+Account Number   : 3385717639135
+Amount           : ₹ 50.0
+Date             : 2026-03-19T22:54:30.518427600
+Description      : Transaction from account. 
+==========================================

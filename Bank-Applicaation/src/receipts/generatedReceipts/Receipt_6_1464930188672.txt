@@ -1,0 +1,8 @@
+================  GG BANK ================
+Transaction Type : Withdrawal
+Transaction ID   : 6
+Account Number   : 1464930188672
+Amount           : ₹ 13.0
+Date             : 2026-03-19T22:27:37.613152100
+Description      : Withdrawal from account.
+==========================================

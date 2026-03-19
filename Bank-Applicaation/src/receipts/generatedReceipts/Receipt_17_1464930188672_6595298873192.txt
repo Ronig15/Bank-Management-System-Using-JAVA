@@ -1,0 +1,9 @@
+================  GG BANK ================
+Transaction Type          : Transfer
+Transaction ID            : 17
+Sender Account Number     : 1464930188672
+Receiver Account Number   :6595298873192
+Amount                    : ₹ 100.0
+Date                      : 2026-03-19T23:09:12.578734600
+Description               : Transaction to account. 
+==========================================

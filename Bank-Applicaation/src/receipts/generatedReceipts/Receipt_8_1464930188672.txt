@@ -1,0 +1,8 @@
+================  GG BANK ================
+Transaction Type : Deposit
+Transaction ID   : 8
+Account Number   : 1464930188672
+Amount           : ₹ 200.0
+Date             : 2026-03-19T22:30:57.646507800
+Description      : Deposit to  account.
+==========================================
